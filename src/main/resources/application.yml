@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: SpringBoot-Keycloak-Application
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/Myrealms
+          jwk-set-uri: http://localhost:8080/realms/Myrealms/protocol/openid-connect/certs
+
+server:
+  port: 8081
